@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# Virtual envs
+venv/
+.venv/
+.env/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Django
+*.sqlite3
+
+# Env files (keep example tracked)
+.env
+.env.local
+.env.development
+.env.production
+!.env.example
+
+# Logs
+*.log
